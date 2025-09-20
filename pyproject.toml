@@ -1,0 +1,12 @@
+[project]
+name = "quant-framework"
+version = "0.1.0"
+description = "A multi-factor quantitative trading framework with Python and Rust."
+authors = [
+    { name = "Your Name", email = "you@example.com" },
+]
+requires-python = ">=3.8"
+
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
